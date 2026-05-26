@@ -2,16 +2,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 *{
-    font-family: "Inter", sans-serif;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
     padding: 0;
     margin: 0;
-}
-
-:root{
-    --text-color-primary: #2B2B2B;
-    --text-color-secondary: #6A6A6A;
-    --primary-color: #652bdf;
-    --secondary-color: rgb(240,234,252);
+    box-sizing: border-box;
 }
 
 body {
@@ -29,7 +23,7 @@ ul {
 .site-header {
     width: 100%;
     background-color: #ffffff;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid #f0f0f0;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -41,16 +35,13 @@ ul {
     justify-content: space-between; 
     padding: 10px 20px;
     height: 64px;
-    max-width: 2000px;
-    margin: 0 auto;
 }
-
 
 .menu-toggle {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 22px;
+    width: 24px;
     height: 16px;
     background: transparent;
     border: none;
@@ -71,88 +62,6 @@ ul {
 
 .logo-box .logo-desktop {
     display: none;
-}
-
-.main-nav, 
-.header-actions {
-    display: none;
-}
-
-/* adaptacion a DESKTOP */
-@media (min-width: 992px) {
-    .header-container {
-        height: 80px;
-        padding: 0 40px;
-    }
-
-    .menu-toggle {
-        display: none;
-    }
-
-    .logo-box .logo-mobile {
-        display: none;
-    }
-
-    .logo-box .logo-desktop {
-        display: block;
-        height: 32px;
-    }
-
-    .main-nav {
-        display: block;
-    }
-
-    .main-nav ul {
-        display: flex;
-        gap: 32px; 
-    }
-
-    .main-nav a {
-        color: #1a1a1a;
-        font-weight: 600;
-        font-size: 15px;
-        transition: color 0.2s ease;
-    }
-
-    .main-nav a:hover {
-        color: #7c3aed; 
-    }
-
-        .header-actions {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-    }
-
-    .btn {
-        padding: 10px 24px;
-        border-radius: 100px;
-        font-weight: 600;
-        font-size: 14px;
-        transition: all 0.2s ease;
-    }
-
-    
-    .btn-secondary {
-        color: #7c3aed;
-        border: 1.5px solid #7c3aed;
-        background-color: transparent;
-    }
-
-    .btn-secondary:hover {
-        background-color: #f3e8ff;
-    }
-
-    .btn-primary {
-        color: #ffffff;
-        background-color: #7c3aed;
-        border: 1.5px solid #7c3aed;
-    }
-
-    .btn-primary:hover {
-        background-color: #6d28d9;
-        border-color: #6d28d9;
-    }
 }
 
  /* seccion vuelo de tu negocio*/
@@ -213,15 +122,151 @@ ul {
     line-height: 1.5;
 }
 
-@media screen and (min-width: 768px) {
+.banner-historias {
+    background-color: #ede5f9; 
+    border-radius: 24px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+    margin-top: 40px; 
+
+.banner-text h3 {
+    font-size: 24px;
+    color: #4a159d; 
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.banner-text p {
+    font-size: 15px;
+    color: #4a159d;
+    font-weight: 500;
+}
+
+.btn-banner {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #6313e9; 
+    padding: 12px 32px;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease; 
+}
+
+
+.btn-banner:hover {
+    background-color: #000000; 
+    color: #a855f7; 
+}
+
+/*Desktop */
+.main-nav,
+.separator,
+.header-actions {
+    display: none;
+}
+
+/* adaptacion desktop */
+@media (min-width: 992px) {
+    .header-container {
+        height: 80px;
+        padding: 0 40px;
+        max-width: 1400px; 
+        margin: 0 auto;
+        justify-content: flex-start; 
+        gap: 32px; 
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .logo-box .logo-mobile {
+        display: none;
+    }
+    .logo-box .logo-desktop {
+        display: block;
+        height: 32px;
+        margin-right: auto; 
+    }
+
+
+    .main-nav {
+        display: block;
+    }
+
+    .main-nav ul {
+        display: flex;
+        gap: 32px;
+    }
+
+
+    .main-nav a {
+        color: #1a1a1a;
+        font-weight: 500;
+        font-size: 15px;
+        padding: 8px 16px; 
+        border-radius: 100px; 
+        background-color: transparent; 
+        transition: all 0.2s ease; 
+    }
+
+    .main-nav a:hover {
+        background-color: #6313e9; 
+        color: #ffffff; 
+
+    .separator {
+        display: block;
+        width: 1px;
+        height: 28px;
+        background-color: #e2e8f0;
+    }
+
+    .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .btn {
+        padding: 10px 26px;
+        border-radius: 100px;
+        font-weight: 600;
+        font-size: 14px;
+        transition: all 0.2s ease;
+    }
+
+    .btn-secondary {
+        color: #6313e9;
+        border: 1.5px solid #6313e9;
+        background-color: transparent;
+    }
+
+    .btn-secondary:hover {
+        background-color: #f5f0ff;
+    }
+
+    .btn-primary {
+        color: #ffffff;
+        background-color: #6313e9;
+        border: 1.5px solid #6313e9;
+    }
+
+    .btn-primary:hover {
+        background-color: #4f0ec3;
+        border-color: #4f0ec3;
+    }
+}
     .cobros-qr__caracteristicas{
         flex-direction: row;
         gap: 16px;
         
     }
 }
-
-@media screen and (min-width: 990px) {
     .titulo{ 
         font-size: 40px;
     }
@@ -244,7 +289,20 @@ ul {
         flex-direction: column;
         width: 1022px;
     }
-}
+
+    .banner-historias {
+        flex-direction: row;
+        justify-content: space-between; 
+        align-items: center;
+        text-align: left;
+        padding: 40px 60px;
+    }
+
+    .banner-text h3 {
+        font-size: 28px;
+    }
 /*RECHEQUEAR TEMA ADAPTACION A DESKTOP Y PRESTAR ATENCION A LOS NOMBRES
 DE LAS CLASES
-REVISAR LOGOS Y CAMBIAR TEXTOS*/
+REVISAR LOGOS Y CAMBIAR TEXTOS
+
+No se que toque pero no me da mas la cabeza */
